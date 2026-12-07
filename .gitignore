@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+renders/
+boards/
+tablet/
+html/
+*.tmp
